@@ -1,6 +1,6 @@
 (function() {
 
-        const CDN_BASE = 'https://' + 'https://staticdelivr.com';
+            const CDN_BASE = 'https' + '://' + 'cdn.' + 'statically.' + 'io/gh/th3nu8/eagler/main/';
 
     const LAUNCH_FILES = [
         {
@@ -20,6 +20,7 @@
             url: CDN_BASE + "1.7.3.html"
         }
     ];
+
 
 
     const BACKGROUND_IMAGE_URL = 'https://cdn.staticdelivr.com/gh/th3nu8/eagler/main/IMG_0018.jpeg';
