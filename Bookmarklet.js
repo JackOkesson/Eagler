@@ -1,6 +1,6 @@
 (function() {
 
-            const CDN_BASE = 'https' + '://' + 'cdn.' + 'statically.' + 'io/gh/th3nu8/eagler/main/';
+    const CDN_BASE = 'https' + '://' + 'cdn.' + 'statically.' + 'io/gh/th3nu8/eagler@main/';
 
     const LAUNCH_FILES = [
         {
