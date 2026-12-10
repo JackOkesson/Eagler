@@ -3,11 +3,11 @@
     const LAUNCH_FILES = [
         {
             name:"Eaglercraft 1.12",
-            url:"https://cdn.jsdelivr.net/gh/th3nu8/eagler@main/v1.12.html"
+            url:"https://cdn.staticdelivr.com/gh/th3nu8/eagler/refs/heads/main/v1.12.html"
         },
         {
             name: "Eaglercraft 1.8",
-            url: "https://cdn.jsdelivr.net/gh/th3nu8/eagler@main/v1.8.html"
+            url: "https://cdn.staticdelivr.com/gh/th3nu8/eagler/refs/heads/main/v1.8.html"
         },
         {
             name:"Eaglercraft 1.5.2",
@@ -19,8 +19,8 @@
         }
     ];
 
-    const BACKGROUND_IMAGE_URL = 'https://raw.githubusercontent.com/th3nu8/eagler/main/IMG_0018.jpeg';
-    const TEXTURE_IMAGE_URL = 'https://raw.githubusercontent.com/th3nu8/eagler/main/IMG_0019.jpeg';
+    const BACKGROUND_IMAGE_URL = 'https://cdn.staticdelivr.com/gh/th3nu8/eagler/main/IMG_0018.jpeg';
+    const TEXTURE_IMAGE_URL = 'https://cdn.staticdelivr.com/gh/th3nu8/eagler/main/IMG_0019.jpeg';
     const HEADER_TEXT = "Eaglercraft Bookmark Launcher";
 
     function launchHtmlInNewWindow(rawHtmlUrl) {
