@@ -1,23 +1,26 @@
 (function() {
 
+        const CDN_BASE = 'https://' + 'https://staticdelivr.com';
+
     const LAUNCH_FILES = [
         {
-            name:"Eaglercraft 1.12",
-            url:"https://cdn.staticdelivr.com/gh/th3nu8/eagler/refs/heads/main/v1.12.html"
+            name: "Eaglercraft 1.12",
+            url: CDN_BASE + "v1.12.html"
         },
         {
             name: "Eaglercraft 1.8",
-            url: "https://cdn.staticdelivr.com/gh/th3nu8/eagler/refs/heads/main/v1.8.html"
+            url: CDN_BASE + "v1.8.html"
         },
         {
-            name:"Eaglercraft 1.5.2",
-            url:"https://cdn.jsdelivr.net/gh/th3nu8/eagler@main/1.5.2.html"
+            name: "Eaglercraft 1.5.2",
+            url: CDN_BASE + "1.5.2.html"
         },
         {
-            name:"Eaglercraft Beta 1.7.3",
-            url:"https://cdn.jsdelivr.net/gh/th3nu8/eagler@main/1.7.3.html"
+            name: "Eaglercraft Beta 1.7.3",
+            url: CDN_BASE + "1.7.3.html"
         }
     ];
+
 
     const BACKGROUND_IMAGE_URL = 'https://cdn.staticdelivr.com/gh/th3nu8/eagler/main/IMG_0018.jpeg';
     const TEXTURE_IMAGE_URL = 'https://cdn.staticdelivr.com/gh/th3nu8/eagler/main/IMG_0019.jpeg';
